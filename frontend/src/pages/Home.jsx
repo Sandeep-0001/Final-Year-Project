@@ -6,7 +6,7 @@ const features = [
     title: 'Leaderboard',
     eyebrow: 'LeetCode',
     description: 'Track campus performance and celebrate consistent problem solvers.',
-    href: 'https://leaderboard.careerprep.tech',
+    href: 'https://gla-leaderboard.vercel.app/',
     action: 'View leaderboard',
     accent: 'cyan',
   },
@@ -14,7 +14,7 @@ const features = [
     title: 'Contest Board',
     eyebrow: 'Compete',
     description: 'Discover upcoming contests and never miss an opportunity to improve.',
-    href: 'https://contest.careerprep.tech',
+    href: 'https://all-contest-board.vercel.app/',
     action: 'Explore contests',
     accent: 'violet',
   },
@@ -123,7 +123,7 @@ export default function Home() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="https://leaderboard.careerprep.tech"
+                href="https://gla-leaderboard.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-lg bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-emerald-500/15 transition-colors hover:bg-emerald-400"
@@ -131,7 +131,7 @@ export default function Home() {
                 View leaderboard
               </a>
               <a
-                href="https://contest.careerprep.tech"
+                href="https://all-contest-board.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-[#111b31] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-cyan-400/60 hover:text-cyan-300"

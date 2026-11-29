@@ -18,7 +18,7 @@ export default function UpcomingFeature() {
             Back to home
           </NavLink>
           <a
-            href="https://leaderboard.careerprep.tech"
+            href="https://gla-leaderboard.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-xl border border-slate-700 px-5 py-3 text-sm font-semibold text-white transition hover:border-cyan-400/60 hover:text-cyan-300"

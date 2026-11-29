@@ -6,9 +6,9 @@ export default function Navbar() {
 
   const navItems = [
     { name: 'Home', href: '/', internal: true },
-    { name: 'Leaderboard', href: 'https://leaderboard.careerprep.tech' },
+    { name: 'Leaderboard', href: 'https://gla-leaderboard.vercel.app/' },
     { name: 'Practice Platform', href: '/upcoming', internal: true },
-    { name: 'Contests', href: 'https://contest.careerprep.tech' },
+    { name: 'Contests', href: 'https://all-contest-board.vercel.app/' },
     { name: 'Resume Tools', href: '/upcoming', internal: true },
     { name: 'Study Material', href: '/upcoming', internal: true },
     { name: 'Login', href: '/upcoming', internal: true }
@@ -60,7 +60,7 @@ export default function Navbar() {
                 )
               )}
               <a
-                href="https://practice.careerprep.tech/login"
+                href="https://gla-leaderboard.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ml-2 bg-cyan-500 hover:bg-cyan-600 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200 transform hover:scale-105 hover:shadow-lg hover:shadow-cyan-500/25"
@@ -119,7 +119,7 @@ export default function Navbar() {
               )
             )}
             <a
-              href="https://practice.careerprep.tech/login"
+              href="https://gla-leaderboard.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
