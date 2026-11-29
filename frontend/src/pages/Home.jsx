@@ -150,15 +150,15 @@ export default function Home() {
               </p>
               <div className="mt-6 grid grid-cols-3 divide-x divide-slate-700/80 border-t border-slate-700/80 pt-5">
                 <div className="pr-3">
-                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">3.5K+</p>
+                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">3.6K+</p>
                   <p className="mt-1 text-xs leading-5 text-slate-400">Active coders</p>
                 </div>
                 <div className="px-3">
-                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">538K+</p>
+                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">727K+</p>
                   <p className="mt-1 text-xs leading-5 text-slate-400">Problems solved</p>
                 </div>
                 <div className="pl-3">
-                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">810+</p>
+                  <p className="text-xl font-bold tracking-tight text-white sm:text-2xl">985+</p>
                   <p className="mt-1 text-xs leading-5 text-slate-400">Contests tracked</p>
                 </div>
               </div>
