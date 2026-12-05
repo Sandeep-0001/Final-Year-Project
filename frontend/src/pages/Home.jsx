@@ -11,7 +11,7 @@ const features = [
     accent: 'cyan',
   },
   {
-    title: 'Contest Board',
+    title: 'Contest GLA',
     eyebrow: 'Compete',
     description: 'Discover upcoming contests and never miss an opportunity to improve.',
     href: 'https://all-contest-board.vercel.app/',
